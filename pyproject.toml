@@ -1,0 +1,10 @@
+[project]
+name = "oracle-ops-tui"
+version = "0.1.0"
+description = "A retro Oracle operations TUI with a React/Ink frontend and Python gateway."
+requires-python = ">=3.11"
+license = "MIT"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

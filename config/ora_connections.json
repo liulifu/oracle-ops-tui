@@ -1,0 +1,27 @@
+{
+  "default": "local-oracle",
+  "scripts_dir": "sql_scripts",
+  "connections": [
+    {
+      "id": "local-oracle",
+      "label": "Local Oracle Free",
+      "mode": "docker",
+      "container": "oraops-oracle",
+      "host": "localhost",
+      "port": 1521,
+      "service": "FREEPDB1",
+      "user": "system",
+      "password_env": "ORA_TUI_LOCAL_PASSWORD"
+    },
+    {
+      "id": "remote-example",
+      "label": "Remote Oracle example",
+      "mode": "oracle",
+      "host": "127.0.0.1",
+      "port": 1521,
+      "service": "FREEPDB1",
+      "user": "system",
+      "password_env": "ORA_TUI_REMOTE_PASSWORD"
+    }
+  ]
+}
